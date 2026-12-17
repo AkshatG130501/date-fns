@@ -93,7 +93,7 @@ export const match: Match = {
   ordinalNumber: buildMatchPatternFn({
     matchPattern: matchOrdinalNumberPattern,
     parsePattern: parseOrdinalNumberPattern,
-    valueCallback: (value) => parseInt(value),
+    valueCallback: (value) => Number.parseInt(value),
   }),
 
   era: buildMatchFn({
