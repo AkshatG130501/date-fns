@@ -97,7 +97,7 @@ export const match: Match = {
     matchPattern: matchOrdinalNumberPattern,
     parsePattern: parseOrdinalNumberPattern,
     valueCallback: function (value) {
-      return parseInt(value, 10);
+      return Number.parseInt(value, 10);
     },
   }),
 
